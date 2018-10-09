@@ -2,7 +2,7 @@
     /*
     Nombre: lang.inc
     Autor: Julio Tuozzo
-    Función: Plantilla de variables de idioma.
+    FunciÃ³n: Plantilla de variables de idioma.
     Function: Group of language variables.
     Ver: 2.12
 */
@@ -52,7 +52,7 @@
     $Ticket_created="Your request has been created the ticket";
     $Ticket_was_stored="Stored ticket";
     $User_doesnt_exists="The user does not exist, complete the data";
-    $Warning="¡¡ WARNING !!";
+    $Warning="Â¡Â¡ WARNING !!";
     $Was_loaded="%1% was loaded";
     $Was_modif="%1% was modifyed";
     $Was_sended_to="Was sended to email address";
@@ -66,9 +66,9 @@
     $Attribute_exists_2="WITH THE VALUE";
     $Attribute_exists_3="EXISTS";
     $Big_attach="The size of the attached file is bigger than %1%";
-    $Blank_name="The name can´t be blank";
+    $Blank_name="The name canÂ´t be blank";
     $Blank_value="ERROR - THE VALUE CAN'T BE BLANK";
-    $Cant_assign_private="Can´t assign an other sector operator to a private ticket";
+    $Cant_assign_private="CanÂ´t assign an other sector operator to a private ticket";
     $Cant_blank_value="Can't be a blank value";
     $Correct_err_to_cont="Correct errors to continue.";
     $Date_client_server_error="ERROR of date of server and local PC, the date of the server is:  ";
@@ -142,7 +142,9 @@
     $Home="Home";
     $Management_requests="Requests management";
     $New_request="New request";
-    $New_ticket="New ticket";
+    $New_ticket="Tickets";
+    $Create_ticket="New ticket";
+    $Upload_tickets ="Massive Upload";
 	$News="News";
     $Operators="Operators";
     $Passwd_change="Password change";
@@ -188,6 +190,7 @@
     $Users_admin="Users administration";
     $Value="Value";
     $Version="Version 2.12 - February 2012";
+    $Load_tickets="Load massive tickets from a file";
 
 
 ## Field labels

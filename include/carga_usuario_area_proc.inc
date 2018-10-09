@@ -2,13 +2,13 @@
 /*
     Nombre: carga_usuario_area_proc.inc
     Autor: Julio Tuozzo jtuozzo@p-hd.com.ar
-    Función: Actualiza las tablas usuario y area con el contenido de usuario_area_tmp
+    Funciï¿½n: Actualiza las tablas usuario y area con el contenido de usuario_area_tmp
     Function: Update the usuario and area tables with the usuario_area_tmp content
     Ver: 2.12
 */
 
 $result=mysql_query("START TRANSACTION") or die (mysql_error());
-// Primero dejo inactivos todos los usuarios y áreas
+// Primero dejo inactivos todos los usuarios y ï¿½reas
 ## At first deactive all the users and areas.
 
 $query="UPDATE usuario SET activo='N'";

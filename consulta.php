@@ -2,14 +2,14 @@
 /*
     Nombre: consulta.php
     Autor: Julio Tuozzo / jtuozzo@p-hd.com.ar
-    Función: Controlador de la consulta avanzada
+    Funciï¿½n: Controlador de la consulta avanzada
     Function: Advanced query controller.
     Ver: 2.12
 */
 
 
-# Primero verifico si ya esta sesionado, si no es así
-# pide usuario y contraseña antes de seguir.
+# Primero verifico si ya esta sesionado, si no es asï¿½
+# pide usuario y contraseï¿½a antes de seguir.
 // First I verify if already this in session, if it is not thus
 // requests usuary and password before following.
 

@@ -2,7 +2,7 @@
 /*
     Nombre: novedades_param.inc.php
     Autor: Julio Tuozzo / jtuozzo@p-hd.com.ar
-    Función: Parámetros de la consulta de novedades 
+    Funciï¿½n: Parï¿½metros de la consulta de novedades 
     Function: News parameters.
     Ver: 2.12
 */
@@ -18,10 +18,18 @@ require('menu.inc');
 
 ## Dibujo la pantalla
 // Drawing the screen
-
+if($_SESSION['MASSIVE_TICKET']==true)    
+{ 
 echo
+"<script>
 
-"<div id='contenido'>$mensaje
+window.onload = function() {
+    document.getElementsByClassName('boton_filtrar').buscar.click();
+}
+</script>";
+}
+echo"
+<div id='contenido'>$mensaje
 <form name='novedades' method='post' action='$_SERVER[PHP_SELF]'>
 <div class='consulta'>
 $News $From:  </td> <td> <INPUT type='text' name='fecha_desde' size='10' maxlength='10' value='$fecha_desde'> ($Date_text) &nbsp;&nbsp; &nbsp; &nbsp;
@@ -33,5 +41,5 @@ $To: <INPUT type='text' name='fecha_hasta' size='10' maxlength='10' value='$fech
 </form>
 </body>
 </html>";
-
+$_SESSION['MASSIVE_TICKET']=false;
 ?>

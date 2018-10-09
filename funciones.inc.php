@@ -494,8 +494,8 @@ function send_e_mail($from_ape_y_nom,$from_e_mail,$to_ape_y_nom,$to_e_mail, $sub
         { ## Guardo el error de env�o de correo
           // Save the e-mail send error
 
-          $body=mysql_real_escape_string(html_entity_decode($body,ENT_QUOTES,"ISO-8859-1"));
-          $error=mysql_real_escape_string(html_entity_decode($mail->ErrorInfo,ENT_QUOTES,"ISO-8859-1"));
+          $body=mysql_real_escape_string(html_entity_decode($body,ENT_QUOTES,"UTF-8"));
+          $error=mysql_real_escape_string(html_entity_decode($mail->ErrorInfo,ENT_QUOTES,"UTF-8"));
           $query="INSERT INTO e_mail_error VALUES
                   (NOW(),
                    '$from_ape_y_nom',

@@ -2,7 +2,7 @@
 /*
     Nombre: menu.inc
     Autor: Julio Tuozzo jtuozzo@p-hd.com.ar
-    Función: Línea del menú principal
+    Funciï¿½n: Lï¿½nea del menï¿½ principal
     Function: Main menu line
     Ver: 2.12
 */
@@ -24,7 +24,12 @@ echo "
 <div id='menu'>
 <ul>
     <li><a href='index.php'>$Home</a></li>
-    <li><a href='ticket_insert.php'>$New_ticket</a></li>
+    <li><a href='#'>$New_ticket</a>
+        <ul>
+            <li><a href='ticket_insert.php'>$Create_ticket</a></li>
+            <li><a href='carga_archivo_tickets.php'>$Upload_tickets</a></li>
+        </ul>
+    </li>
     <li><a href='#'>$Consults</a>
 	   <ul>
 	    <li><a href='novedades.php'>$News</a></li>

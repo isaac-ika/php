@@ -2,12 +2,12 @@
 /*
     Nombre: carga_usuario_area_load.inc
     Autor: Julio Tuozzo jtuozzo@p-hd.com.ar
-    Función: Proceso que carga el archivo CSV en la tabla usuario_area_tmp
+    FunciÃ³n: Proceso que carga el archivo CSV en la tabla usuario_area_tmp
     Function: Load CSV file in the usuario_area_tmp 
     Ver: 2.12
 */
 
-// Valido que haya algún archivo y que el tamaño no sea mayor al permitido
+// Valido que haya algÃºn archivo y que el tamaÃ±o no sea mayor al permitido
 $archivo = $_FILES["archivo_csv"]["tmp_name"];
 $tamanio_archivo = $_FILES["archivo_csv"]["size"];
 $tipo_archivo = $_FILES["archivo_csv"]["type"];
@@ -18,7 +18,7 @@ $delimitador=$_POST['delimitador'];
 if (strlen($nombre_archivo)<1) // valido que se haya ingresado un archivo
         {$mensaje=$mensaje."$UPR_error_found $Attach_file";
         }
-elseif($tamanio_archivo>$_SESSION['PHD_MAX_ATTACH']) // verifico que el tamaño del archivo adjunto no sea mayor a $_SESSION[PHD_MAX_ATTACH].
+elseif($tamanio_archivo>$_SESSION['PHD_MAX_ATTACH']) // verifico que el tamaÃ±o del archivo adjunto no sea mayor a $_SESSION[PHD_MAX_ATTACH].
 	    { $Big_attach=str_replace("%1%",$text_max_attach,$Big_attach );
     	  $mensaje.="$Big_attach";
     	}
@@ -44,10 +44,12 @@ else
 	$f700 = fwrite($fp, $fphd);
 	fclose($fp);
 
+	$archivo_uploaded = str_replace("/", "\\", $archivo_upload);
+	$archivo_uploaded = str_replace("\\", "\\\\", $archivo_uploaded);
 	// Lo cargo en la tabla de archivos.
     $result=mysql_query("START TRANSACTION") or die (mysql_error());
     
-	$query="LOAD DATA LOW_PRIORITY INFILE '$archivo_upload' 
+	$query="LOAD DATA LOW_PRIORITY LOCAL INFILE '$archivo_uploaded' 
 	REPLACE
 	INTO TABLE usuario_area_tmp
 	FIELDS TERMINATED BY '$delimitador'
@@ -61,7 +63,7 @@ else
 	 nombre)";
 	 $insert=mysql_query($query) or die (mysql_error());
 	 
-	 // Elimino las claves vacías
+	 // Elimino las claves vacÃ­as
 	## Delete the empties keys
 
  	 $query="DELETE FROM usuario_area_tmp

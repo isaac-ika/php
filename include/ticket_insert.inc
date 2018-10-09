@@ -1,9 +1,9 @@
 <?PHP
 /*
     Nombre: ticket_insert.inc
-    Autores: Luis Raymundo Solís Peralta / pepperray01@gmail.com
-             Víctor Orlando Santiago Sánchez / vrsa9208@gmail.com
-    Función: Formulario de ingreso de ticket de mesa de ayuda.
+    Autores: Luis Raymundo Solï¿½s Peralta / pepperray01@gmail.com
+             Vï¿½ctor Orlando Santiago Sï¿½nchez / vrsa9208@gmail.com
+    Funciï¿½n: Formulario de ingreso de ticket de mesa de ayuda.
     Function: Form of entrance of ticket of help desk.
     Ver: 2.12
 */
@@ -43,8 +43,8 @@ echo
 require('menu.inc');
 
 ## Funcion JavaScript que verifica que al salir del formulario
-## esten vacíos los campos usuario e incidente por si apretó
-## el botón "Cerrar" por error.
+## esten vacï¿½os los campos usuario e incidente por si apretï¿½
+## el botï¿½n "Cerrar" por error.
 
 // Javascript function  that verifies that when leaving the form
 // the fields 'user' and 'incident' are empty in case the button 'Cerrar' (Close)
@@ -180,8 +180,8 @@ echo
     </table>
 
 <br />";
-//Cambios para el campo prioridad. La lectura de valores se hará desde la BD y sólo si el registro se encuentra activo.
-//Víctor Orlando Santiago Sánchez, Trejo Pèrez Yahuitl Tonatiu
+//Cambios para el campo prioridad. La lectura de valores se harï¿½ desde la BD y sï¿½lo si el registro se encuentra activo.
+//Vï¿½ctor Orlando Santiago Sï¿½nchez, Trejo Pï¿½rez Yahuitl Tonatiu
 //vrsa9208 (2016-05-05)
 //Anterior:
 /*<table  width='95%' cellpadding='3' cellspacing='1' align='center' >
@@ -265,7 +265,7 @@ echo   "</select>
             echo "<OPTION $selected value='$row[operador_id]'> $row[operador_id] - $row[ape_y_nom] / $row[sector_id]  </OPTION> \n";
          }
 
-         //LRSP: Creamos el catálogo de sitio
+         //LRSP: Creamos el catï¿½logo de sitio
 echo
 "               
         </SELECT>
@@ -335,7 +335,7 @@ echo
 
 
 
- //LRSP: Creamos el catálogo de categoria
+ //LRSP: Creamos el catï¿½logo de categoria
 
 echo
 "               
@@ -362,11 +362,11 @@ echo
 "               </SELECT>
        </td>";
 
-## Ahora armo la lista de clasificación de tipo y subtipo, primero
+## Ahora armo la lista de clasificaciï¿½n de tipo y subtipo, primero
 ## armo la lista de los "tipos";
 // Make the list of classification of type and subtype, at first
-// make the list of the “types”;
-//LRSP: Mandamos a traer el valor más actual del catálogo categoría.
+// make the list of the ï¿½typesï¿½;
+//LRSP: Mandamos a traer el valor mï¿½s actual del catï¿½logo categorï¿½a.
 $categoria_ant=$_POST['categoria'];
 $converted = html_entity_decode($categoria_ant, ENT_QUOTES,"ISO-8859-1");//Convertimos el registro para que acepte acentos.
 
@@ -400,7 +400,7 @@ echo
 
        </td>";
 
-## Ahora armo la lista de selección de subtipos.
+## Ahora armo la lista de selecciï¿½n de subtipos.
 // Make the subtype list.
 $tipo_ant=$_POST['tipo'];
 $tipo_ant= html_entity_decode($tipo_ant);
@@ -495,7 +495,7 @@ echo
  </div>";
 
 
-    ## Verifico si tengo número de ticket anterior para informarlo al operador
+    ## Verifico si tengo nï¿½mero de ticket anterior para informarlo al operador
     // Verify if exists the previous ticket number to inform it yo the operator.
 
       if ($_SESSION['PHD_SEQ_TICKET_ID']>0)
@@ -519,4 +519,3 @@ echo "
 
 
 ?>
-
