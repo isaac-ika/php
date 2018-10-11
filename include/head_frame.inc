@@ -11,7 +11,7 @@ echo
 <html>
 
 <head>
-  <meta http-equiv='Content-Type' content='text/html; charset=utf-8'>
+  <meta http-equiv='Content-Type' content='text/html; charset=iso-8859-1'>
   <title>PHD Help Desk &nbsp; ($_SESSION[PHD_OPERADOR]) - $_SESSION[PHD_APE_Y_NOM] /C5</title>
   <link href='phd.css' rel='stylesheet' type='text/css' />
   <link rel='shortcut icon' href='favicon.ico' type='image/x-icon' />

@@ -41,6 +41,7 @@
     $By="por";
     $Comment_added="Comentario agregado";
 	$Explain_load="Al presionar <em>Cargar</em> solo quendan activos los usuarios del archivo CSV, con los datos actualizados.";	
+    $Explain_load_ticket="Al presionar <em>Cargar</em> se agregaran los datos del archivo CSV, como se muestran en la tabla siguiente";
 	$File_loaded="Archivo cargado, %1% registros procesados";
     $Input_the_code="Ingrese el c&oacute;digo que se muestra en la imagen superior";
     $Mail_sent="Se ha enviado el correo con la contrase&ntilde;a de ";

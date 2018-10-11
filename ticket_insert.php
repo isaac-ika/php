@@ -1,8 +1,8 @@
 <?PHP
 /*
     Nombre: ticket_insert.php
-    Autor: Luis Raymundo Solís Peralta / pepperray01@gmail.com
-    Función: Ingreso de ticket en la base de datos
+    Autor: Luis Raymundo Solï¿½s Peralta / pepperray01@gmail.com
+    Funciï¿½n: Ingreso de ticket en la base de datos
     Function: Insert ticket in the data base.
     Ver: 2.12
 */
@@ -90,7 +90,7 @@ $sitio=$_POST['sitio'];
 
 if (!isSet($_POST['prioridad']))
     {$prioridad=3;
-     $private_check="checked"; // Aquí detecto que el formulario esta en blanco e inicializo el ticket como privado
+     $private_check="checked"; // Aquï¿½ detecto que el formulario esta en blanco e inicializo el ticket como privado
     }
 else
     {$prioridad=$_POST['prioridad'];}
@@ -119,9 +119,9 @@ $tamanio_adjunto = $_FILES["adjunto"]["size"];
 $tipo_adjunto = $_FILES["adjunto"]["type"];
 $nombre_adjunto = $_FILES["adjunto"]["name"];
 
-## Verfico que se haya ingresado por "submit"", si no es así muestro
+## Verfico que se haya ingresado por "submit"", si no es asï¿½ muestro
 ## el formulario para ingresar la info del ticket.
-// Verfy that has entered by “submit "", if it is not thus show
+// Verfy that has entered by ï¿½submit "", if it is not thus show
 // the form to enter info of the ticket.
 
 if(!isSet($_POST['guardar']))
@@ -165,7 +165,7 @@ if (strlen($incidente)==0) ## Verifico que haya ingresado el incidente
    {$mensaje.="<br> $No_incident";
    }
 
-if($tamanio_adjunto>$_SESSION['PHD_MAX_ATTACH']) // verifico que el tamaño del archivo adjunto no sea mayor a $_SESSION[PHD_MAX_ATTACH].
+if($tamanio_adjunto>$_SESSION['PHD_MAX_ATTACH']) // verifico que el tamaï¿½o del archivo adjunto no sea mayor a $_SESSION[PHD_MAX_ATTACH].
     { $Big_attach=str_replace("%1%",$text_max_attach,$Big_attach );
       $mensaje.="<br> $Big_attach";
     }
@@ -212,7 +212,7 @@ if (strlen($estado)==0) ## Verifico que haya ingresado estado
    }
 
 
-if (!fecha_valida($fecha_ultimo_estado))  ## Verfico que el formato de la fecha de ultimo estado sea válido
+if (!fecha_valida($fecha_ultimo_estado))  ## Verfico que el formato de la fecha de ultimo estado sea vï¿½lido
                                           // Verify that the last state date format is valid.
     {$mensaje.="<br> $No_valid_format_lsd";
     }
@@ -222,7 +222,7 @@ elseif (strtotime(fecha_mysql($fecha))>strtotime(fecha_mysql($fecha_ultimo_estad
     }
 
 if (isSet($mensaje))  ## Hay errores, los muestro y no proceso el ticket
-                      // Error found, show the errors and doesn´t procces the ticket
+                      // Error found, show the errors and doesnï¿½t procces the ticket
    {$mensaje=$UPR_error_found.$mensaje;
     require($Include.'ticket_insert.inc');
     exit();
@@ -307,10 +307,10 @@ else  ## No hubo errores, guardo el registro
              '$id_abierto',
              '$sitio')";
       //echo"Mando esto a la BD: ".$query;
-     $query=str_replace("''","null",$query);  // coloco null en los campos vacíos
+     $query=str_replace("''","null",$query);  // coloco null en los campos vacï¿½os
      $insert=mysql_query($query) or die (mysql_error());
 
-     ## Levanto el número de ticket para informarlo al operador.
+     ## Levanto el nï¿½mero de ticket para informarlo al operador.
      // Get the number of ticket to inform it to the operator.
 
      $query="SELECT LAST_INSERT_ID() as seq_ticket_id";
@@ -331,7 +331,7 @@ else  ## No hubo errores, guardo el registro
                  NULL,
                  NULL,
                  '$comentario',
-                 '$visible',
+                 '$privado',
                  NULL,
                  NULL,
                  NULL,

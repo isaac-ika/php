@@ -2,18 +2,18 @@
 /*
     Nombre: novedades_condition.inc
     Autor: Julio Tuozzo
-    Función: Arma la condición de la consulta
+    Funciï¿½n: Arma la condiciï¿½n de la consulta
     Function: Make the query condition
     Ver: 2.12
 */
 
-## Verifico si esta seteado el botón de submit "buscar", si es así
-## armo la condición de búsqueda y la guardo en una variable global,
-## calculo el número de páginas para paginar el resultado.
-## De lo contrario rescato la condición desde la variable global y veo
-## en qué página tengo que buscar.
+## Verifico si esta seteado el botï¿½n de submit "buscar", si es asï¿½
+## armo la condiciï¿½n de bï¿½squeda y la guardo en una variable global,
+## calculo el nï¿½mero de pï¿½ginas para paginar el resultado.
+## De lo contrario rescato la condiciï¿½n desde la variable global y veo
+## en quï¿½ pï¿½gina tengo que buscar.
 
-// Verify if ius set button of submit “buscar”, if he is thus make the condition
+// Verify if ius set button of submit ï¿½buscarï¿½, if he is thus make the condition
 // search and keep it in a global variable, calculate the number of pages to paging
 // the result. Otherwise retrieve the condition from the global variable and get in
 // what page must look for.
@@ -34,7 +34,7 @@ foreach($_POST as $clave => $valor)
       $$campo=trim(htmlentities($valor,ENT_QUOTES,"ISO-8859-1"));
      }
 
-## Armo el título con las condiciones de filtro de la consulta
+## Armo el tï¿½tulo con las condiciones de filtro de la consulta
 // Compose the title with the query conditions
     
 $titulo=$News;
@@ -63,7 +63,7 @@ if (strlen($fecha_hasta)>0)
         else
 			{$titulo.=" <b>$To :</b> $fecha_hasta,";
 
-        	 ## Le sumo un día a la fecha hasta para que incluya los tickets ingresados en esa fecha.
+        	 ## Le sumo un dï¿½a a la fecha hasta para que incluya los tickets ingresados en esa fecha.
           	 $fecha_hasta=date('Y-m-d',strtotime(fecha_mysql($fecha_hasta))+(24*60*60));
              $condicion_tk.="{$MyPHD}ticket.insert_datetime<'$fecha_hasta' AND ";
              $condicion_st.="st.insert_datetime<'$fecha_hasta' AND ";
@@ -88,7 +88,7 @@ $titulo=strlen($titulo)>strlen($News) ? substr($titulo,0,strlen($titulo)-1)."." 
 $condicion_tk=" WHERE $Filtro_ticket AND ".$condicion_tk;
 $condicion_st=" WHERE $Filtro_ticket AND ".$condicion_st;
 
-## Saco el último AND de las cadenas $condicion_tk y $condicion_st y armo la consulta
+## Saco el ï¿½ltimo AND de las cadenas $condicion_tk y $condicion_st y armo la consulta
 $condicion_tk=substr($condicion_tk,0,-5);
 $condicion_st=substr($condicion_st,0,-5);
 
@@ -107,7 +107,7 @@ $_SESSION['PHD_NEWS_QUERY']="SELECT '$New' AS tipo, seq_ticket_id, insert_dateti
 $_SESSION['PHD_NEWS_TITULO']=$titulo;
     
 
-## cuento cuántos registros arroja la consulta
+## cuento cuï¿½ntos registros arroja la consulta
 // Count the rows of the query
     
 $query=$_SESSION['PHD_NEWS_QUERY'];
@@ -115,5 +115,5 @@ $result=mysql_query($query) or die (mysql_error());
 $q_registros = mysql_num_rows($result);
 $pagina=1;
 $orden="insert_datetime";
-$sentido="ASC";
+$sentido="DESC";
 ?>

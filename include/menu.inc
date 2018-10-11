@@ -28,6 +28,7 @@ echo "
         <ul>
             <li><a href='ticket_insert.php'>$Create_ticket</a></li>
             <li><a href='carga_archivo_tickets.php'>$Upload_tickets</a></li>
+            <li><a href='cierra_archivo_tickets.php'>Cierre Masivo</a></li>
         </ul>
     </li>
     <li><a href='#'>$Consults</a>
