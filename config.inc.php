@@ -2,28 +2,21 @@
     /*
     Nombre: config.inc.php
     Autor: Julio Tuozzo
-    Funci√≥n: Plantilla de variables de conexi√≥n con la base de datos.
+    FunciÛn: Plantilla de variables de conexiÛn con la base de datos.
     Function: Group of variables of database conection.
     Ver: 2.12
 */
     //$Host = 'localhost'; // Nombre del servidor de la base de datos MySQL.
                              // Name of the MySQL data base server.
+    $Host = 'localhost'; // Nombre del servidor de la base de datos MySQL.
 
-    $Host = '10.19.113.27'; // Nombre del servidor de la base de datos MySQL.	Desarrollo
-    //$Host = 'localhost'; // Nombre del servidor de la base de datos MySQL.	Produccion
-
-
- 	$Usuario = 'desarrollo'; // usuario con que PHD Help Desk se conectar√° a la base de datos.	Desarrollo
+    $Usuario = 'root'; // usuario con que PHD Help Desk se conectar· a la base de datos.
                            // user whereupon PHD Help Desk will connect to the MySQL data base.
-    //$Usuario = 'root'; // usuario con que PHD Help Desk se conectar√° a la base de datos.		Produccion
-                           // user whereupon PHD Help Desk will connect to the MySQL data base.
-     
-    $Contrasena = 'desarrollo'; // contrase√±a del usuario.	Desarrollo
-                                  // User's password.                       
-    //$Contrasena = '.r00t*'; // contrase√±a del usuario.	Produccion
-     
-    $Base = 'mesa_ayuda';									//Desarrollo
-    //$Base = 'Bd_hd'; // nombre de la base de datos.		//Produccion
+                           
+    $Contrasena = '.r00t*'; // contraseÒa del usuario.
+                                  // User's password.
+
+    $Base = 'Bd_hd'; // nombre de la base de datos.
                     	         // data base name.
 
     $Include = './include/'; /* Ruta donde se encuentran los archivos que se llaman en require() / include ()
@@ -34,10 +27,10 @@
                                empty this variable*/
                               
                         
-    $MyPHD = '';  // Prefijo de los nombres de las tablas en esta instalaci√≥n
+    $MyPHD = '';  // Prefijo de los nombres de las tablas en esta instalaciÛn
                         // Tables name prefix in this installation.
                   
-# Variables de conexi√≥n con el servidor de correo.
+# Variables de conexiÛn con el servidor de correo.
 // E-mail server conection variables
     /*$Mail_host = 'outlook.caepccm.df.gob.mx';
     $Mail_usuario = 'helpdesk_caepccm@caepccm.df.gob.mx';
@@ -47,15 +40,12 @@
     //Cambio de Dominio del Correo. Nueva Cuenta
     //$Mail_usuario = 'helpdesk_caepccm@caepccm.df.gob.mx';
     //$Mail_clave = 'Password2016';
-    /*
+    //
     $Mail_usuario = 'mesadeayuda@c5.cdmx.gob.mx';
     $Mail_clave = 'Helpdesk2017';
     $Mail_port = 25;
-*/
-    $Mail_usuario = 'caepccmc4i@gmail.com';
-    $Mail_clave = 'C1ud4ds3gur4';
-    $Mail_port = 25;
-    # Variables de instalaci√≥n
+
+    # Variables de instalaciÛn
     // Installation variables.
 
     

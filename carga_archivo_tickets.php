@@ -15,7 +15,7 @@ $text_max_attach=conv_bytes($_SESSION['PHD_MAX_ATTACH']);
 ## Me conecto con la base de datos
 // Database connect
 
-$Conect=mysql_connect($Host,$Usuario,$Contrasena) or die (mysql_error());
+$Conect=mysql_connect($Host,$Usuario,$Contrasena,false,128) or die (mysql_error());
 $Uso=mysql_select_db($Base) or die (mysql_error());
 
 if (get_magic_quotes_gpc())
@@ -46,7 +46,7 @@ if (isset($_POST['inicio']))
 
 if (isset($_POST['cargar_tickets']))
 		{
-			require($Include.'carga_archivo_tickets_load.inc');
+		 	require($Include.'carga_archivo_tickets_load.inc');
 		}
 
 if (isset($_POST['procesar_tickets']))

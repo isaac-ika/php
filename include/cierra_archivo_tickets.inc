@@ -7,7 +7,7 @@
     Ver: 2.12
 */
 
-$opcion=$Load_tickets;
+$opcion=$Load_cierre_tickets;
 $ancho_cargar=22+(strlen($Load)*9);
 $ancho_inicio=22+(strlen($Home)*10);
 require('head.inc');

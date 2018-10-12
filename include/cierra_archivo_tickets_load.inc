@@ -27,16 +27,19 @@ elseif ($tamanio_archivo<1) // valido que exista el archivo
         {$No_attach=str_replace("%1%"," $nombre_archivo ",$No_attach );
          $mensaje.="$UPR_error_found $No_attach";
 		}
-else if (!file_exists('./tickets_upload')) {
-			mkdir('./tickets_upload', 0777, true);
-		}
-elseif(!is_readable("./tickets_upload/"))
-		{$mensaje.="$UPR_error_found $No_upload_folder";
-		}
 else
 	{// Guardo el archivo CSV en un temporal
 		$ruta=substr($_SERVER['SCRIPT_FILENAME'],0,strrpos($_SERVER['SCRIPT_FILENAME'],"/"));
 		$ruta=$ruta."/tickets_upload/";
+
+		if(!file_exists($ruta)){
+                        mkdir($ruta,0777,true);
+                }
+                if(!is_readable($ruta))
+                {
+                        $mensaje.="$UPR_error_found $No_upload_folder";
+                }
+
 		$archivo_upload=date("Y_m_d_H_i_s");
 		$archivo_upload=$ruta.$archivo_upload."_cerrar.csv";
 		$fp = fopen($archivo,"rt");
@@ -46,12 +49,11 @@ else
 		$fp = fopen($archivo_upload,"wt");
 		$f700 = fwrite($fp,	mb_convert_encoding($fphd,'UTF-8',$encoding));
 		fclose($fp);
-		$archivo_uploaded = str_replace("/", "\\", $archivo_upload);
-		$archivo_uploaded = str_replace("\\", "\\\\", $archivo_uploaded);
+
 		// Lo cargo en la tabla de archivos.
 		$result=mysql_query("START TRANSACTION") or die (mysql_error());
 		
-		$query="LOAD DATA LOW_PRIORITY LOCAL INFILE '$archivo_uploaded' 
+		$query="LOAD DATA LOW_PRIORITY LOCAL INFILE '$archivo_upload' 
 		REPLACE
 		INTO TABLE sigo_ticket_temp
 		FIELDS TERMINATED BY '$delimitador'

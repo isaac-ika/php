@@ -36,20 +36,18 @@ else
 	$archivo_upload=date("Y_m_d_H_i_s");
 	$archivo_upload=$ruta.$archivo_upload.".csv";
 
-	$fp = fopen($archivo,"rt");
+	$fp = fopen($archivo,'r+');
 	$fphd = fread($fp, $tamanio_archivo);
 	fclose($fp);
-
-	$fp = fopen($archivo_upload,"wt");
+	
+	$fp = fopen($archivo_upload,'w+')
 	$f700 = fwrite($fp, $fphd);
 	fclose($fp);
 
-	$archivo_uploaded = str_replace("/", "\\", $archivo_upload);
-	$archivo_uploaded = str_replace("\\", "\\\\", $archivo_uploaded);
 	// Lo cargo en la tabla de archivos.
     $result=mysql_query("START TRANSACTION") or die (mysql_error());
     
-	$query="LOAD DATA LOW_PRIORITY LOCAL INFILE '$archivo_uploaded' 
+	$query="LOAD DATA LOW_PRIORITY INFILE '$archivo_upload' 
 	REPLACE
 	INTO TABLE usuario_area_tmp
 	FIELDS TERMINATED BY '$delimitador'

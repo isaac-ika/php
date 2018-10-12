@@ -203,7 +203,8 @@
     $Users_admin="Administraci&oacute;n de usuarios";
     $Value="Valor";
     $Version="Versi&oacute;n 2.12 - Febrero 2012";
-    $Load_tickets="Carga de masiva de tickets desde archivo";
+    $Load_tickets="Carga masiva de tickets desde archivo";
+    $Load_cierre_tickets="Cierre masivo de tickets desde archivo";
     $Ticket_file_content="El archivo debera contener los siguientes campos";
     
 

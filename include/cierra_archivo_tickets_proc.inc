@@ -291,40 +291,9 @@ while($row1 = mysql_fetch_assoc($result1))
 				$id_abierto = $row['id_abierto'];
 				$sitio = $row['idsitio'];
 				
-				$query="INSERT INTO {$MyPHD}sigo_ticket VALUES
-				(NULL,
-				$seq_ticket_id,
-				NOW(),
-				'$operador',
-				NULL,
-				'$State',
-				NULL,
-				'$estado',
-				NULL,
-				'$visible',
-				NULL,
-				NULL,
-				NULL,
-				'$operador',
-				null,
-				NOW(),
-				'$id_abierto',
-				'$sitio')";
-				//echo"Mando esto a la BD: ".$query;
-				$query=str_replace("''","null",$query);  // coloco null en los campos vac�os
-				$insert=mysql_query($query) or die (mysql_error());
-				$update.="estado='$estado', ";
-				$update.="fecha_ultimo_estado=NOW(), ";
-				$update.="operador_ultimo_estado='$operador', ";
-			} 
-			else
-			{
-				$estado_ant = $row['valor_actual'];
-				$visible = $row['visible'];
-				$id_abierto = $row['id_abierto'];
-				$sitio = $row['idsitio'];
-				
-				$query="INSERT INTO {$MyPHD}sigo_ticket VALUES
+
+				if($estado != $estado_ant){
+					$query="INSERT INTO {$MyPHD}sigo_ticket VALUES
 				(NULL,
 				$seq_ticket_id,
 				NOW(),
@@ -349,6 +318,42 @@ while($row1 = mysql_fetch_assoc($result1))
 				$update.="estado='$estado', ";
 				$update.="fecha_ultimo_estado=NOW(), ";
 				$update.="operador_ultimo_estado='$operador', ";
+				}
+			} 
+			else
+			{
+				$estado_ant = $row['valor_actual'];
+				$visible = $row['visible'];
+				$id_abierto = $row['id_abierto'];
+				$sitio = $row['idsitio'];
+				
+				if($estado != $estado_ant){
+					$query="INSERT INTO {$MyPHD}sigo_ticket VALUES
+				(NULL,
+				$seq_ticket_id,
+				NOW(),
+				'$operador',
+				NULL,
+				'$State',
+				'$estado_ant',
+				'$estado',
+				NULL,
+				'$visible',
+				NULL,
+				NULL,
+				NULL,
+				'$operador',
+				null,
+				NOW(),
+				'$id_abierto',
+				'$sitio')";
+				//echo"Mando esto a la BD: ".$query;
+				$query=str_replace("''","null",$query);  // coloco null en los campos vac�os
+				$insert=mysql_query($query) or die (mysql_error());
+				$update.="estado='$estado', ";
+				$update.="fecha_ultimo_estado=NOW(), ";
+				$update.="operador_ultimo_estado='$operador', ";
+				}
 			}
 			$donde_hay_coma=strrpos($update,",");
 			if ($donde_hay_coma>0)
