@@ -22,7 +22,7 @@ echo " <form method='post' action='{$_SERVER['PHP_SELF']}?orden=$orden&sentido=$
                <span style='position:absolute; right:50px'> 
 			   		<input class='boton_salir' style='width: {$ancho_salir}px;' type='submit' value='$Home' name='inicio' />
                </span>
-               <br />$Explain_load
+               <br />$Explain_load_ticket
     </div> <br />";
     
 require('ant_123_prox.inc');  ## Línea que muestra <Ant | 1 2 3..... | Prox>

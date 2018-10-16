@@ -205,6 +205,7 @@
     $Version="Versi&oacute;n 2.12 - Febrero 2012";
     $Load_tickets="Carga masiva de tickets desde archivo";
     $Load_cierre_tickets="Cierre masivo de tickets desde archivo";
+    $Load_retro_tickets="Retroalimentaci&oacute;n masiva de tickets desde archivo";
     $Ticket_file_content="El archivo debera contener los siguientes campos";
     
 
@@ -236,7 +237,7 @@
     $Actual_pswd="Contrase&ntilde;a actual";
     $New_pswd="Nueva contrase�a";
     $Retype_pswd="Reingrese nueva contrase&ntilde;a";
-    $Elec_mail="Correo electrónico";
+    $Elec_mail="Correo electr&oacute;nico";
     $Access_level="Nivel de acceso";
     $Administrator="Administrador";
     $Name="Nombre";

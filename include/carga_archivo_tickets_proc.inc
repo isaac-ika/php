@@ -111,7 +111,7 @@ while($row1 = mysql_fetch_assoc($result1))
 			
 			if (strlen(asignado_a)>0)
 				{ 
-				send_ticket($asignado_a,$seq_ticket_id,$Filtro_ticket);
+					send_ticket($asignado_a,$seq_ticket_id,$Filtro_ticket);
 				}
 }
 

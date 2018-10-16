@@ -1,6 +1,5 @@
 <?PHP
 
-
 session_start();
 require('config.inc.php');
 include($Include.'lang.inc');

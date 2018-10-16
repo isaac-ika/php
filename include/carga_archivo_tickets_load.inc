@@ -28,6 +28,10 @@ elseif ($tamanio_archivo<1) // valido que exista el archivo
         {$No_attach=str_replace("%1%"," $nombre_archivo ",$No_attach );
          $mensaje.="$UPR_error_found $No_attach";
 	}
+elseif($tipo_archivo != 'text/csv')
+	{
+		$mensaje.="$UPR_error_found EL FORMATO DEL ARCHIVO NO ES EL CORRECTO";
+	}
 else
 	{// Guardo el archivo CSV en un temporal
 		$ruta=substr($_SERVER['SCRIPT_FILENAME'],0,strrpos($_SERVER['SCRIPT_FILENAME'],"/"));
@@ -38,7 +42,6 @@ else
 		}
 		if(!is_readable($ruta))
                 {
-			echo "entro2";
 			$mensaje.="$UPR_error_found $No_upload_folder";
                 }
 		$archivo_upload=date("Y_m_d_H_i_s");
