@@ -6,9 +6,10 @@
     Function: Group of variables of database conection.
     Ver: 2.12
 */
-    //$Host = 'localhost'; // Nombre del servidor de la base de datos MySQL.
+    $Host = '127.0.0.1'; // Nombre del servidor de la base de datos MySQL.
+
                              // Name of the MySQL data base server.
-    $Host = 'localhost'; // Nombre del servidor de la base de datos MySQL.
+    //$Host = '10.19.113.27'; // Nombre del servidor de la base de datos MySQL.
 
     $Usuario = 'root'; // usuario con que PHD Help Desk se conectará a la base de datos.
                            // user whereupon PHD Help Desk will connect to the MySQL data base.
@@ -38,7 +39,7 @@
     $Mail_port = 587;*/
     $Mail_host = '10.19.121.5';
     //Cambio de Dominio del Correo. Nueva Cuenta
-    //$Mail_usuario = 'helpdesk_caepccm@caepccm.df.gob.mx';
+    //$Bd_hdio = 'helpdesk_caepccm@caepccm.df.gob.mx';
     //$Mail_clave = 'Password2016';
     //
     $Mail_usuario = 'mesadeayuda@c5.cdmx.gob.mx';

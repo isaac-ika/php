@@ -77,7 +77,7 @@ while($row1 = mysql_fetch_assoc($result1))
 			$query="SELECT LAST_INSERT_ID() as seq_ticket_id";
 			$result=mysql_query($query) or die (mysql_error());
 			$row = mysql_fetch_array($result);
-			$_SESSION['PHD_SEQ_TICKET_ID']=$seq_ticket_id=$row['seq_ticket_id'];
+			$seq_ticket_id=$row['seq_ticket_id'];
 
 			if (strlen($comentario)>1) ## Hay un comentario, se abre el seguimiento
 										// There is a comment, it's open a follow up
@@ -92,7 +92,7 @@ while($row1 = mysql_fetch_assoc($result1))
 						NULL,
 						NULL,
 						'$comentario',
-						'S',
+						'$visible',
 						NULL,
 						NULL,
 						NULL,
@@ -111,7 +111,7 @@ while($row1 = mysql_fetch_assoc($result1))
 			
 			if (strlen(asignado_a)>0)
 				{ 
-				send_ticket($asignado_a,$seq_ticket_id,$Filtro_ticket);
+					send_ticket($asignado_a,$seq_ticket_id,$Filtro_ticket);
 				}
 }
 

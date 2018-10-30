@@ -50,18 +50,18 @@
     $Next="Siguiente";
     $No="NO";
     $None="[Ninguno]";
-    $Pswd_was_changed="Su contrase�a ha sido cambiada con �xito";
+    $Pswd_was_changed="Su contrase&ntildea ha sido cambiada con &eacute;xito";
     $Previous="Anterior";
     $Pswd_expired="SU CONTRASE&Ntilde;A HA EXPIRADO, DEBE CAMBIARLA";
-    $Request_was_send="Se ha enviado la solicitud de soporte %1%, recuerde este n�mero para futuras referencias.";
+    $Request_was_send="Se ha enviado la solicitud de soporte %1%, recuerde este n&uacute;mero para futuras referencias.";
     $Subtype_of="Subtipo de";
-    $Ticket_was_stored="Se guard� el ticket";
+    $Ticket_was_stored="Se guard&oacute; el ticket";
     $User_doesnt_exists="El usuario no existe, complete los datos";
-    $Warning="�� ATENCION !!";
+    $Warning="¡¡ ATENCION !!";
     $Was_modif="%1% fue modificado";
     $Was_loaded="%1% fue ingresado";
     $Yes="SI";
-    $Select_area="Seleccione �rea";
+    $Select_area="Seleccione &Aacute;rea";
 
 ## Mensajes de error
     $Are_opers_in="ERROR - Existen operadores activos en el sector";
@@ -82,9 +82,9 @@
     $Err_input_passwd="ERROR - Ingrese su contrase&ntilde;a";
     $Err_level_access="Error de nivel de acceso";
     $Err_max_row_1="ERROR - La consulta selecciona";
-    $Err_max_row_2="filas y el m�ximo permitido es de";
-    $Err_max_row_3="ampl�e el apellido y/o nombre";
-    $Err_parameters_file="Error en el archivo de par�metros, debe contener un registro y se han le�do %1%";
+    $Err_max_row_2="filas y el m&aacute;ximo permitido es de";
+    $Err_max_row_3="ampl&iacute;e el apellido y/o nombre";
+    $Err_parameters_file="Error en el archivo de par&aacute;metros, debe contener un registro y se han le&iacute;do %1%";
     $Error_captcha="ERROR - C&oacute;digo incorrecto";
     $High_than_16m="No puede ser mayor a 16.000.000";
     $Inactive_user="ERROR - Usuario inactivo";
@@ -131,7 +131,7 @@
     $User_not_exists="ERROR - El usuario no existe";
     $Sector_exists="El sector ya existe";
     $Was_updated_1="ERROR - Este ticket ha sido actualizado por:";
-    $Was_updated_2="despu�s que se leyeron los datos del registro <br> Imposible realizar la actualizaci�n";
+    $Was_updated_2="despu&eacute;s que se leyeron los datos del registro <br> Imposible realizar la actualizaci&oacute;n";
 
 
 ## Opciones de men� y links
@@ -205,6 +205,7 @@
     $Version="Versi&oacute;n 2.12 - Febrero 2012";
     $Load_tickets="Carga masiva de tickets desde archivo";
     $Load_cierre_tickets="Cierre masivo de tickets desde archivo";
+    $Load_retro_tickets="Retroalimentaci&oacute;n masiva de tickets desde archivo";
     $Ticket_file_content="El archivo debera contener los siguientes campos";
     
 
@@ -222,8 +223,8 @@
 	$Field_delimiter="Delimitador de campo";
     $From="desde";
     $To="hasta";
-    $Last_state_date="Fecha �ltimo estado";
-    $Last_state_oper="Operador �ltimo estado";
+    $Last_state_date="Fecha &Uacute;ltimo estado";
+    $Last_state_oper="Operador &uacute;ltimo estado";
     $Operator="Operador";
     $User="Usuario";
     $Password="Contrase&ntilde;a";
@@ -234,9 +235,9 @@
     $Input_by="Ingresado por";
     $Comment="Comentario";
     $Actual_pswd="Contrase&ntilde;a actual";
-    $New_pswd="Nueva contrase�a";
+    $New_pswd="Nueva contrase&ntilde;a";
     $Retype_pswd="Reingrese nueva contrase&ntilde;a";
-    $Elec_mail="Correo electrónico";
+    $Elec_mail="Correo electr&oacute;nico";
     $Access_level="Nivel de acceso";
     $Administrator="Administrador";
     $Name="Nombre";
@@ -281,17 +282,17 @@
 
 ## Mensajes de correo electr�nico
     $Access_at="Ingrese en";
-    $Alert_comment_subjet="Aviso: se agreg� un comentario a su solicitud #%1%";
-    $Alert_ticket_comment_subjet="Aviso: el usuario (%1%) - %2% agreg� un comentario al ticket #%3%";
-    $Alert_user_request_subjet="Aviso: se ingres� la solicitud de soporte #%1%";
+    $Alert_comment_subjet="Aviso: se agreg&oacute; un comentario a su solicitud #%1%";
+    $Alert_ticket_comment_subjet="Aviso: el usuario (%1%) - %2% agreg&oacute; un comentario al ticket #%3%";
+    $Alert_user_request_subjet="Aviso: se ingres&oacute; la solicitud de soporte #%1%";
     $Body_new_oper_1="Ha sido dado de alta en PHD Help Desk.";
-    $Body_new_pswd_1="Se ha modificado su contrase�a en PHD Help Desk.";
+    $Body_new_pswd_1="Se ha modificado su contrase&ntilde;a en PHD Help Desk.";
     $Body_new_pswd_2="Su usuario es:";
-    $Body_new_pswd_3="y su contrase�a:";
-    $Body_new_pswd_4="El sistema le solicitar� que cambie esta contrase�a una vez que haya ingresado.";
+    $Body_new_pswd_3="y su contrase&ntildea:";
+    $Body_new_pswd_4="El sistema le solicitar&aacute; que cambie esta contrase&ntilde;a una vez que haya ingresado.";
     $Comment_added_by="Comentario agregado por %1%, el %2% a las %3%";
     $Subject_new_oper="Alta en PHD Help Desk";
-    $Subject_new_pswd="Nueva contrase�a para PHD Help Desk";
+    $Subject_new_pswd="Nueva contrase&ntilde;a para PHD Help Desk";
     $Try_e_mail="Se intent&oacute; enviar a la direcci&oacute;n de correo";
     $Was_sended_to="Se envi&oacute; a la direcci&oacute;n de correo";
 
@@ -319,13 +320,13 @@
 
 	$Explain_assign_ticket="Si se tilda este campo, los tickets se deben asignar obligatoriamente a un operador.";
     $Explain_date_format="Formato de fecha";
-    $Explain_dias_psw="Cantidad de d�as en los que no se puede usar una contrase&ntilde;a anterior como nueva contrase&ntilde;a.";
+    $Explain_dias_psw="Cantidad de d&iacute;as en los que no se puede usar una contrase&ntilde;a anterior como nueva contrase&ntilde;a.";
     $Explain_from_user_request=" Remitente del correo que se env&iacute;a a los operadores cuando se ingresa una solicitud de soporte.";
     $Explain_from_user_psw="Remitente del correo que se env&iacute;a a los usuarios cuando generan su contrase&ntilde;a.";
     $Explain_max_attach="Tama&ntilde;o m&aacute;ximo en bytes de un archivo adjunto al ticket, este valor no puede superar los 16000000.";
     $Explain_max_dif_min="M&aacute;xima diferencia en minutos que puede haber entre el cliente que ejecuta <strong>PHD Help Desk</strong> y el servidor de base de datos. Si no desea que <strong>PHD Help Desk</strong> controle esta diferencia coloque este valor en 1440 o mayor.";
-    $Explain_max_lines_export="Cantidad m&aacute;xima de l�neas que se pueden exportar de la base.";
-    $Explain_max_lines_screen="Cantidad m&aacute;xima de l�neas que se muestran en una consulta por pantalla.";
+    $Explain_max_lines_export="Cantidad m&aacute;xima de l&iacute;neas que se pueden exportar de la base.";
+    $Explain_max_lines_screen="Cantidad m&aacute;xima de l&iacute;neas que se muestran en una consulta por pantalla.";
     $Explain_main_screen_state="Estado que tienen los tickets que se muestran asignados al operador en la pantalla inicial.";
     $Explain_state_alert="Valor del estado que alertar&aacute; al operador si ya hay un ticket ingresado para el mismo usuario.";
     $Explain_validez_psw="Cantidad de d&iacute;as de validez de contrase&ntilde;a para un operador.";
@@ -333,7 +334,7 @@
 
 	$Comma="Coma";
 	$Semicolon="Punto y coma";
-	$Tab="Tabulaci�n";
+	$Tab="Tabulaci&oacute;n";
 
 ## Texto de formato de fecha
 

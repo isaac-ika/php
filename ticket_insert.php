@@ -331,7 +331,7 @@ else  ## No hubo errores, guardo el registro
                  NULL,
                  NULL,
                  '$comentario',
-                 '$privado',
+                 '$visible',
                  NULL,
                  NULL,
                  NULL,

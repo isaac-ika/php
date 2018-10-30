@@ -4,7 +4,7 @@
 session_start();
 require('config.inc.php');
 include($Include.'lang.inc');
-if (!isset($_SESSION['PHD_NIVEL']) or $_SESSION['PHD_NIVEL']<20)
+if (!isset($_SESSION['PHD_NIVEL']))
     {include($Include.'login.inc');
      exit();
     }

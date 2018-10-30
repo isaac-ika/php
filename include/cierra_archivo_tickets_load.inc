@@ -16,6 +16,8 @@ $nombre_archivo = $_FILES["cierra_tickets_csv"]["name"];
 $delimitador=$_POST['delimitador'];
 $lineseparator = "\r\n";
 
+
+
 if (strlen($nombre_archivo)<1) // valido que se haya ingresado un archivo
         {$mensaje=$mensaje."$UPR_error_found $Attach_file";
         }
@@ -27,6 +29,9 @@ elseif ($tamanio_archivo<1) // valido que exista el archivo
         {$No_attach=str_replace("%1%"," $nombre_archivo ",$No_attach );
          $mensaje.="$UPR_error_found $No_attach";
 		}
+elseif ($tipo_archivo != 'application/vnd.ms-excel'){
+	$mensaje.= "$UPR_error_found EL FORMATO DEL ARCHIVO NO ES EL CORRECTO";
+}
 else
 	{// Guardo el archivo CSV en un temporal
 		$ruta=substr($_SERVER['SCRIPT_FILENAME'],0,strrpos($_SERVER['SCRIPT_FILENAME'],"/"));
@@ -45,9 +50,8 @@ else
 		$fp = fopen($archivo,"rt");
 		$fphd = fread($fp, $tamanio_archivo);
 		fclose($fp);
-		$encoding = mb_detect_encoding($fphd,"UTF-8,ISO-8859-1,WINDOWS-1252");
 		$fp = fopen($archivo_upload,"wt");
-		$f700 = fwrite($fp,	mb_convert_encoding($fphd,'UTF-8',$encoding));
+		$f700 = fwrite($fp,$fphd);
 		fclose($fp);
 
 		// Lo cargo en la tabla de archivos.

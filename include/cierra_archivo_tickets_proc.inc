@@ -40,6 +40,10 @@ while($row1 = mysql_fetch_assoc($result1))
 
 			$asignado_a_ant = $row['asignado_a'];
 			$visible = $row['visible'];
+			if($visible == null || $visible == '')
+			{
+			   $visible= 'N';
+			}
 			$id_abierto = $row['id_abierto'];
 			$sitio = $row['idsitio'];
 
@@ -93,6 +97,11 @@ while($row1 = mysql_fetch_assoc($result1))
 		}else{
 			$asignado_a_ant = $row['valor_actual'];
 			$visible = $row['visible'];
+
+			if($visible == null || $visible == '')
+			{
+			   $visible= 'N';
+			}
 			$id_abierto = $row['id_abierto'];
 			$sitio = $row['idsitio'];
 	
@@ -157,6 +166,11 @@ while($row1 = mysql_fetch_assoc($result1))
 
 		
 		$visible = $row['visible'];
+
+			if($visible == null || $visible == '')
+			{
+			   $visible= 'N';
+			}
 		$id_abierto = $row['id_abierto'];
 		$sitio = $row['idsitio'];
 				$query="INSERT INTO {$MyPHD}sigo_ticket VALUES
@@ -203,6 +217,11 @@ while($row1 = mysql_fetch_assoc($result1))
 
 			$asignado_a_ant = $row['asignado_a'];
 			$visible = $row['visible'];
+
+			if($visible == null || $visible == '')
+			{
+			   $visible= 'N';
+			}
 			$id_abierto = $row['id_abierto'];
 			$sitio = $row['idsitio'];
 
@@ -235,6 +254,11 @@ while($row1 = mysql_fetch_assoc($result1))
 		}else{
 			$asignado_a_ant = $row['valor_actual'];
 			$visible = $row['visible'];
+
+			if($visible == null || $visible == '')
+			{
+			   $visible= 'N';
+			}
 			$id_abierto = $row['id_abierto'];
 			$sitio = $row['idsitio'];
 	
@@ -288,6 +312,11 @@ while($row1 = mysql_fetch_assoc($result1))
 
 				$estado_ant = $row['estado'];
 				$visible = $row['visible'];
+
+			if($visible == null || $visible == '')
+			{
+			   $visible= 'N';
+			}
 				$id_abierto = $row['id_abierto'];
 				$sitio = $row['idsitio'];
 				
@@ -324,6 +353,11 @@ while($row1 = mysql_fetch_assoc($result1))
 			{
 				$estado_ant = $row['valor_actual'];
 				$visible = $row['visible'];
+
+			if($visible == null || $visible == '')
+			{
+			   $visible= 'N';
+			}
 				$id_abierto = $row['id_abierto'];
 				$sitio = $row['idsitio'];
 				
