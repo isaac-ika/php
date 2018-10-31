@@ -53,6 +53,40 @@ else
 		$f700 = fwrite($fp,$fphd);
 		fclose($fp);
 		
+
+		$file = fopen($archivo_upload,"r");
+				while(($row1 = fgetcsv($file))!= FALSE){
+						
+						for($i= 0;$i<count($row1);$i++)
+						{
+							$rowi = trim($row1[$i]);
+							$array[] = $rowi;
+							
+						}
+						$result=mysql_query("START TRANSACTION") or die (mysql_error());
+						$query = "INSERT INTO {$MyPHD}ticket_temp VALUES
+							('$array[0]',
+							'$array[1]',
+							'$array[2]',
+							'$array[3]',
+							'$array[4]',
+							'$array[5]',
+							'$array[6]',
+							'$array[7]',
+							'$array[8]',
+							'$array[9]',
+							'$array[10]',
+							'$array[11]',
+							'$array[12]',
+							'$array[13]',
+							'$array[14]',
+							'$array[15]',
+							'$array[16]'
+							)";
+							$insert=mysql_query($query) or die (mysql_error());	
+							unset($array);
+				}
+		/*		
 		// Lo cargo en la tabla de archivos.
 		$result=mysql_query("START TRANSACTION") or die (mysql_error());
 		$query="LOAD DATA LOW_PRIORITY LOCAL INFILE '$archivo_upload' 
@@ -79,7 +113,7 @@ else
 		 id_abierto)";
 
 		$insert=mysql_query($query) or die (mysql_error());
-		 
+		 */
 		 // Elimino las claves vacías
 		## Delete the empties keys
 	

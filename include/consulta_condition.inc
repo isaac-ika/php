@@ -206,6 +206,6 @@ $result=mysql_query($query) or die (mysql_error().$query);
 $row = mysql_fetch_array($result);
 $q_registros=$row['cuantos'];
 $pagina=1;
-$orden="seq_ticket_id";
-$sentido="ASC";
+$orden="fecha";
+$sentido="DESC";
 ?>

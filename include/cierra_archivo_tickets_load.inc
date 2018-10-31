@@ -54,6 +54,25 @@ else
 		$f700 = fwrite($fp,$fphd);
 		fclose($fp);
 
+		$file = fopen($archivo_upload,"r");
+				while(($row1 = fgetcsv($file))!= FALSE){
+						
+						for($i= 0;$i<count($row1);$i++)
+						{
+							$rowi = trim($row1[$i]);
+							$array[] = $rowi;
+							
+						}
+						$result=mysql_query("START TRANSACTION") or die (mysql_error());
+						$query = "INSERT INTO {$MyPHD}sigo_ticket_temp VALUES
+							('$array[0]',
+							'$array[1]',
+							'$array[2]',
+							'$array[3]'
+							)";
+							$insert=mysql_query($query) or die (mysql_error());	
+							unset($array);
+				}
 		// Lo cargo en la tabla de archivos.
 		$result=mysql_query("START TRANSACTION") or die (mysql_error());
 		
