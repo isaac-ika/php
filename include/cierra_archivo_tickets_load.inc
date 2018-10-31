@@ -73,6 +73,7 @@ else
 							$insert=mysql_query($query) or die (mysql_error());	
 							unset($array);
 				}
+/*
 		// Lo cargo en la tabla de archivos.
 		$result=mysql_query("START TRANSACTION") or die (mysql_error());
 		
@@ -86,7 +87,7 @@ else
 		 asignado_a,
 		 estado)";
 		 $insert=mysql_query($query) or die (mysql_error());
-		 
+*/		 
 		 // Elimino las claves vacías
 		## Delete the empties keys
 	
